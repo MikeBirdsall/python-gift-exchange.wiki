@@ -15,16 +15,40 @@ including thoughts on the information needed.
 |santalist||||List of all drawing groups|
 ||id|integer|primary key|
 ||listname|text|unique|
+||adminid|integer|
 |santalistmember ||||Set of people involved in Secret Santa drawing |
 ||listid|integer|
 ||userid |integer|
 |clan|||||List of all clans|
 ||id|integer|primary key|
 ||clanname|text|unique|
+||adminid|integer|
 |clanmember ||||Group of people sharing a wishlist|
 ||clanid|integer|
-||userid|integer}
+||userid|integer|
+|wish||||Gift Wishes that people have created|
+||id|
+||created|datetime|
+||by|userid|
+||for|userid|
+||description|text|
+||numberwanted|integer|
+||expires|datetime|
+|gift||||Responses to wishes|
+||id|
+||bought|datetime|
+||giftid|
+||by|userid|
+||for|userid|
+||note|text|
+||numberbought|integer|
 
 
 
-   
+
+
+
+
+## Notes
+1. Might combine santalist and clanlist with indicator saying which or both. Would mean there couldn't be independentent santalists and clanlists with same name; they would have to have the same members.
+2. That would also combined clanmember and santalistmember tables. 
