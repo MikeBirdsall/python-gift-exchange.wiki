@@ -3,7 +3,7 @@ including thoughts on the information needed.
 
 ## Database Tables
 
-| Table | Column | Type | features | Description |
+| Table | Column | Type | constraints | Description |
 |---|---|---|---|---|
 |person ||||Information about a specific person involved in drawings or wishlists |
 || id | integer | unique required | System provided userid, invisible to user|
