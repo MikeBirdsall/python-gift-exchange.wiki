@@ -37,7 +37,7 @@ including thoughts on the information needed.
 |gift||||Responses to wishes|
 ||id|
 ||bought|datetime|
-||giftid|
+||wishid|
 ||by|userid|
 ||for|userid|
 ||note|text|
