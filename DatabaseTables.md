@@ -12,13 +12,6 @@ including thoughts on the information needed.
 ||nickname | text |optional |short name unique within a clan |
 ||birthday | text |optional | either MM-DD or YYYY-MM-DD used to determine birthdays |
 ||email | text | required |Allows password reset and required and optional notifications. Some users (infants, for instance) may be managed by someone else, so this e-mail may be shared |
-|santalist||||List of all drawing groups|
-||id|integer|primary key|
-||listname|text|unique|
-||adminid|integer|
-|santalistmember ||||Set of people involved in Secret Santa drawing |
-||listid|integer|
-||userid |integer|
 |clan|||||List of all clans|
 ||id|integer|primary key|
 ||clanname|text|unique|
@@ -26,6 +19,19 @@ including thoughts on the information needed.
 |clanmember ||||Group of people sharing a wishlist|
 ||clanid|integer|
 ||userid|integer|
+|message
+||sender|person key||                                                    
+||sent|datetime||                                                               
+||subject|text|                                                                 
+||body|text|                                                                    
+||status|enum|                                                                  
+|santalist||||List of all drawing groups|
+||id|integer|primary key|
+||listname|text|unique|
+||adminid|integer|
+|santalistmember ||||Set of people involved in Secret Santa drawing |
+||listid|integer|
+||userid |integer|
 |wish||||Gift Wishes that people have created|
 ||id|
 ||created|datetime|
@@ -42,7 +48,12 @@ including thoughts on the information needed.
 ||for|userid|
 ||note|text|
 ||numberbought|integer|
-
+|relationship|from|person key|The one having the relationship|                  
+||relation|enum|Relationship, like parent, child, sibling, spouse|              
+||to|person key|The one related to|                                             
+|||||                                                                           
+|proxy|principal|person key|The one being proxied|                              
+||proxy|person key|The proxy|                         
 
 
 
