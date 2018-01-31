@@ -1,7 +1,5 @@
 Some comments in early days of design, before it's appropriate to use issues.
 
-### 01-CreateUser
-* Need navigation button back to Home, perhaps others?
 ### 00-SiteInitialization
 * `</br>` should be `<br>` (for HTML) or` <br />` (for XHTML)
 * Empty `<tr></tr>` requires a child element
@@ -19,7 +17,7 @@ Some comments in early days of design, before it's appropriate to use issues.
 * Need `</form>`
 ### 01-CreateUser
 * Closed table `</table>` twice
-* No Home navigation button
+* Need navigation button back to Home, perhaps elsewhere as well?
 ### 01-SiteAdminCalendar
 * `<table height=>` not valid attribute, needs css (`<table style="...">`)
 * Need quotes around attribute values, center, top, fuschia, ...
