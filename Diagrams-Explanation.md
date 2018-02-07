@@ -7,11 +7,11 @@ A series of diagrams has been created to show the interactions of the various we
 * Lines indicate that after action the focus returns to the calling page
 * Arrows indicate change of focus from current page to the next page.
 * Bidirectional arrows indicate that pages have buttons to change focus back and forth
-* Connectors indicate that the page includes all the functions of another page.  Specifically used for the administrators to show that they include all the functions of lower privileged individuals. 
+* Connectors indicate that the page includes all the functions of another page.  Specifically used for the administrators to show that they include all the functions of lower privileged individuals. The arrow head indicates inherit from location
 # Colors
 * Blue - user
 * Green - Start here
 * Red - End Here
-* ? - Group Administrator
+* Yellow - Group Administrator
 * ? - Backup Administrator
 * ? - Master Site Administrator
