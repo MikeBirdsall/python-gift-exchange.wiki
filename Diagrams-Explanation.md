@@ -13,5 +13,5 @@ A series of diagrams has been created to show the interactions of the various we
 * Green - Start here
 * Red - End Here
 * Yellow - Group Administrator
-* ? - Backup Administrator
-* ? - Master Site Administrator
+* Violet - Backup Administrator
+* Gold - Master Site Administrator
